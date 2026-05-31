@@ -1,0 +1,9 @@
+{
+  "name": "bnwebtools",
+  "version": "2.1.0",
+  "description": "Bangla Unicode Web Tools - typing layout and encoding converter",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

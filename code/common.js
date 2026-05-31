@@ -81,7 +81,7 @@ function Insert(field, text)
 	else
 	{
 		var scrollTop = field.scrollTop;
-		field.value += value;
+		field.value += text;
 		field.focus();
 		field.scrollTop = scrollTop;
 	}

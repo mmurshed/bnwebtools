@@ -29,7 +29,7 @@ function bnwGetCookie(name) {
 
 // from Bill Dortch's Cookie Functions (hidaho.com) 
 function bnwDeleteCookie(name,path,domain) {
-  if (getCookie(name)) {
+  if (bnwGetCookie(name)) {
     document.cookie = name + "=" +
       ((path) ? "; path=" + path : "") +
       ((domain) ? "; domain=" + domain : "") +
